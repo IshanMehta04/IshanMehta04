@@ -16,6 +16,7 @@ Exploring how customer needs, business goals, and technical constraints translat
 
 | Project | Product focus |
 | --- | --- |
+| [Signal — Feedback Intelligence](https://github.com/IshanMehta04/signal-feedback-intelligence) | Feedback triage, explainable theme classification, RICE prioritization and optional AI integration |
 | [ShopHub](https://github.com/IshanMehta04/shophub-frontend) | E-commerce discovery, wishlist, cart, and checkout workflows |
 | [E-Commerce](https://github.com/IshanMehta04/E-Commerce) | Shopping journey and cart state management prototype |
 | [NFT Marketplace](https://github.com/IshanMehta04/NFT-MARKETPLACE) | Digital asset marketplace and Web3 exploration |
